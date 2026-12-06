@@ -20,6 +20,7 @@ Planned organization
 - notebooks/ - Jupyter Notebook scripts
 - docs/ - Scientific documentation and methodology
 - data/ - inventory of images and instructions for accessing data
+- requirements.txt - Python Library
 
 
 
