@@ -17,9 +17,9 @@ site of the Peleforo Gon Coulibaly University.
 Planned organization
 ------------------------------------------------------------------------------------------------------------------------------------
 
-notebooks/ - Jupyter Notebook scripts
-docs/ - Scientific documentation and methodology
-data/ - inventory of images and instructions for accessing data
+- notebooks/ - Jupyter Notebook scripts
+- docs/ - Scientific documentation and methodology
+- data/ - inventory of images and instructions for accessing data
 
 
 
