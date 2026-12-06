@@ -17,8 +17,15 @@ site of the Peleforo Gon Coulibaly University.
 Planned organization
 ------------------------------------------------------------------------------------------------------------------------------------
 
+notebooks/ - Jupyter Notebook scripts
+docs/ - Scientific documentation and methodology
+data/ - inventory of images and instructions for accessing data
 
 
 
 Progression
 ------------------------------------------------------------------------------------------------------------------------------------
+
+Once the orthomosaic has been created, you must use the script and follow the various steps in our Notebook to detect and count all 
+the trees in our botanical garden.
+
